@@ -1,0 +1,8 @@
+{
+  "appId": "id.sch.smpn2parigi.siabsen",
+  "appName": "SiAbsen Spenduri",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
